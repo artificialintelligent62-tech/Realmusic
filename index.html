@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Music - Music Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!_ _navebar_ _>
+    <div class="navbar">
+        <div class="logo"><i class="fa-solid fa-house"></i><Best Music</div>
+    </div>
+
+    <!search Bar__>
+    <div class="search-bar">
+    <input type="text" placeholder="Search songs or videos...">
+<button><i class="fas fa-search"></i></button></div>
+
+    <header>
+        <div class="container">
+            <div class="logo">Best Music</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h1>Experience Music Like Never Before</h1>
+            <p>Discover, stream, and download your favorite tracks and videos</p>
+        </section>
+
+        <!-- Audio Section -->
+        <section class="audio-section">
+            <h2><i class="fas fa-music"></i> Featured Tracks</h2>
+            <div class="track-list">
+                <div class="track">
+                    <i class="fas fa-play-circle floating" style="font-size: 24px;"></i>
+                    <div style="flex: 1;">
+                        <h4>Ocean Waves</h4>
+                        <p>Chill Ambient • 3:45</p>
+                        <audio class="audio-player" controls>
+                            <source src="music/Jimmy_Choo_Choo___Guri__Official_Video__Ft_Ikka___Jaani___B_Praak___Arvindr_Khaira__GeetMP3(128k).mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                    <!-- <button class="download-btn" onclick="music/Gallan_Kariye(128k).mp3">
+                        <i class="fas fa-download"></i> Download
+                    </button> -->
+                    <a href="music/Jimmy_Choo_Choo___Guri__Official_Video__Ft_Ikka___Jaani___B_Praak___Arvindr_Khaira__GeetMP3(128k).mp3" download>
+                        <button>Download</button>
+                        </a>
+                </div>
+
+                <div class="track">
+                    <i class="fas fa-play-circle floating" style="font-size: 24px;"></i>
+                    <div style="flex: 1;">
+                        <h4>pyar_karda</h4>
+                        <p>Jass Manak • 4:20</p>
+                        <audio class="audio-player" controls>
+                            <source src="music/Pyar_Karda___Jass_Manak__Full_Video__Lover_-_Guri_-_Punjabi_Song__-_Geet_MP3(720p).mp4" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                    <button class="download-btn" onclick="downloadTrack('music/Pyar_Karda___Jass_Manak__Full_Video__Lover_-_Guri_-_Punjabi_Song__-_Geet_MP3(720p).mp4')">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+
+                <div class="track">
+                    <i class="fas fa-play-circle floating" style="font-size: 24px;"></i>
+                    <div style="flex: 1;">
+                        <h4>tagde_karam</h4>
+                        <p>sumit_parta• 2:55</p>
+                        <audio class="audio-player" controls>
+                            <source src="music/Sumit_Parta__Tagde_Karam___Official_Music_Video____New_Haryanvi_Song_2025___T-Series_Haryanvi(128k).mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                    <button class="download-btn" onclick="downloadTrack('Mountain Echo')">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div class="video-card">
+  <!-- Video instead of image -->
+  <video width="320" height="180" controls>
+    <source src="music/Gallan_Kariye_-_Guri_Feat_Jumana___Chobbxr___Amber___Latest_Punjabi_Song_2025___Trio_Records(1080p).mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <h4>Gallan_Kariye</h4>
+  <p>Guri</p>
+  <button class="music/Gallan_Kariye_-_Guri_Feat_Jumana___Chobbxr___Amber___Latest_Punjabi_Song_2025___Trio_Records(1080p).mp4" onclick="downloadVideo('neon-nights.mp4')">
+    <i class="music/Gallan_Kariye_-_Guri_Feat_Jumana___Chobbxr___Amber___Latest_Punjabi_Song_2025___Trio_Records(1080p).mp4"></i> Download HD
+  </button>
+</div>
+
+<div class="video-card">
+  <video width="320" height="180" controls>
+    <source src="music/Yaar_Beli___Guri__Official_Video__Deep_Jandu___Parmish_Verma___Punjabi_Song___GK_Digital___Geet_MP3(720p).mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <h4>Yarr_beli  </h4>
+  <p>Guri</p>
+  <button class="music/Gallan_Kariye_-_Guri_Feat_Jumana___Chobbxr___Amber___Latest_Punjabiong_2025___" onclick="downloadVideo('music/Yaar_Beli___Guri__Official_Video__Deep_Jandu___Parmish_Verma___Punjabi_Song___GK_Digital___Geet_MP3(720p).mp4')">
+    <i class="music/Gallan_Kariye_-_Guri_Feat_Jumana___Chobbxr___Amber___Latest_Punjabiong_2025___"></i> Download HD
+    
+  </button>
+</div>
+
+        <!-- Social Media Section -->
+        <section class="social-section">
+            <h2>Connect With Us</h2>
+            <p>Follow for updates, exclusive content, and more</p>
+            <div class="social-icons">
+                <a href="https://open.spotify.com/" class="social-icon"><i class="fab fa-spotify"></i></a>
+                <a href="https://www.youtube.com/" class="social-icon"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <!-- <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a> -->
+                <a href="https://x.com/" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Best Music. All rights reserved.</p>
+            <p>Experience the future of music</p>
+        </div>
+    </footer>
+
+    <script>
+        function downloadTrack(trackName) {
+            alert(Downloading "${trackName}"...\n(Note: This is a demo. In a real application, this would trigger an actual download.));
+        }
+
+        function downloadVideo(videoName) {
+            alert(Downloading "${videoName}"...\n(Note: This is a demo. In a real application, this would trigger an actual download.));
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const audioPlayers = document.querySelectorAll('audio');
+            audioPlayers.forEach(player => {
+                player.addEventListener('play', function() {
+                    audioPlayers.forEach(other => {
+                        if (other !== player && !other.paused) {
+                            other.pause();
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
